@@ -1,0 +1,6 @@
+{
+  "name": "NutriSnap",
+  "description": "AI-powered instant caloric and nutritional tracker, water log, wearable activity sync, and automated meal planning recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
